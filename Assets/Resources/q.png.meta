@@ -116,12 +116,12 @@ TextureImporter:
       name: q_0
       rect:
         serializedVersion: 2
-        x: 1084
-        y: 419
-        width: 134
-        height: 186
+        x: 280
+        y: 129
+        width: 129
+        height: 184
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

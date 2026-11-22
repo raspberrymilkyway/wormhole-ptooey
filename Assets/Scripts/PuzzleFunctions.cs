@@ -85,16 +85,16 @@ public class PuzzleFunctions : MonoBehaviour
         //
     }
     public void square(){
-        //
+        WaveGenerator.wg.drawSquare();
     }
     public void sawtooth(){
-        //
+        WaveGenerator.wg.drawSawtooth();
     }
     public void triangle(){
-        //
+        WaveGenerator.wg.drawTriangle();
     }
     public void sine(){
-        //
+        WaveGenerator.wg.drawSine();
     }
 
     public void medbayLabel(){

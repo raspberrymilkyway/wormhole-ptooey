@@ -12,6 +12,7 @@ public class Scene_Start : MonoBehaviour
     public Button cont;
     public TMP_Text[] endingText = new TMP_Text[6];
     public Image[] endingImg = new Image[6];
+    public Image wormholeImg;
 
     void Start(){
         sc_st = this;
@@ -30,6 +31,10 @@ public class Scene_Start : MonoBehaviour
             if (!ends[i]){
                 endingText[i].text = "???";
                 endingImg[i].sprite = Resources.Load<Sprite>("q");
+            }
+            if (i == 3 && !ends[i]){
+                //snatched
+                wormholeImg.sprite = Resources.Load<Sprite>("q");
             }
         }
     }

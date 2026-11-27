@@ -4,6 +4,8 @@ using System;
 using System.Collections.Generic;
 using UnityEngine.InputSystem;
 
+// this is much longer than i thought it would be but i'm not breaking it up
+
 public class PuzzleFunctions : MonoBehaviour
 {
     public static PuzzleFunctions pf;
@@ -62,6 +64,7 @@ public class PuzzleFunctions : MonoBehaviour
         puzzles.SetActive(false);
     }
 
+    //BOMB
     public void cutIncorrectWire(){
         Bomb.bomb.detonate();
     }
@@ -72,17 +75,18 @@ public class PuzzleFunctions : MonoBehaviour
         Bomb.bomb.defuse();
     }
 
+    //RADIO
     public void increaseAmplitude(){
-        //
+        WaveGenerator.wg.increaseAmplitude();
     }
     public void decreaseAmplitude(){
-        //
+        WaveGenerator.wg.decreaseAmplitude();
     }
     public void increaseFrequency(){
-        //
+        WaveGenerator.wg.increaseFrequency();
     }
     public void decreaseFrequency(){
-        //
+        WaveGenerator.wg.decreaseFrequency();
     }
     public void square(){
         WaveGenerator.wg.drawSquare();
@@ -97,13 +101,7 @@ public class PuzzleFunctions : MonoBehaviour
         WaveGenerator.wg.drawSine();
     }
 
-    public void medbayLabel(){
-        //draggable
-    }
-    public void medbayButton(){
-        //
-    }
-
+    // MICROWAVE
     public void microwaveDoor(){
         // open or close door
         open = !open;
@@ -132,6 +130,7 @@ public class PuzzleFunctions : MonoBehaviour
         //???
     }
 
+    // MEDBAY
     public void blue(){
         swapColor = false;
         colorIndex = Array.IndexOf(colors, "blue");

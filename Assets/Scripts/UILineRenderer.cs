@@ -36,7 +36,7 @@ public class UILineRenderer : MaskableGraphic
             Vector2 point = points[i];
             
             if (i < points.Count-1){
-                angle = getAngle(points[i], points[i+1]) + 45f; 
+                angle = getAngle(points[i], points[i+1]) + 90f;
             }
             drawVerticiesForPoint(point, vh, angle);
         }
@@ -65,16 +65,27 @@ public class UILineRenderer : MaskableGraphic
     }
 
     protected internal void setPosition(int index, Vector2 position){
+        setPositionNoPush(index, position);
+        UpdateGeometry();
+    }
+    protected internal void setPositionNoPush(int index, Vector2 position){
         if (points.Count < positionCount){
             points.Add(position);
         }
         else{
             points[index] = position;
         }
+    }
+    protected internal void finishSetPosition(){
+        //split this in the hopes that it's less taxing
         UpdateGeometry();
     }
     protected internal void changePositionCount(int newct){
         positionCount = newct;
         points = new List<Vector2>(positionCount);
+    }
+    protected internal void clearScreen(){
+        changePositionCount(0);
+        UpdateGeometry();
     }
 }

@@ -500,8 +500,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -148, y: 191.3844}
-  m_SizeDelta: {x: 727.6874, y: 228.9187}
+  m_AnchoredPosition: {x: -148, y: 192}
+  m_SizeDelta: {x: 728, y: 229}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &305783053
 MonoBehaviour:
@@ -516,10 +516,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lineRend: {fileID: 305783054}
-  points: 50
-  amplitude: 2
+  points: 250
+  amplitude: 1.2
   frequency: 5
-  xLimits: {x: -25, y: 25}
+  xLimits: {x: -125, y: 125}
   movementSpeed: 5
 --- !u!114 &305783054
 MonoBehaviour:

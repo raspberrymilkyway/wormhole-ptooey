@@ -18,14 +18,18 @@ public class PuzzleFunctions : MonoBehaviour
     public GameObject bodyAnchor;
     public GameObject puzzleCursorTop;
     public GameObject puzzleCursorBottom;
+    public GameObject gluglug;
+    public GameObject microwaveDoor;
+    public GameObject plateJars;
     public GameObject[] microNum = new GameObject[3];
+    public GameObject[] jars = new GameObject[12];
 
     protected internal bool alreadySolved;
     private System.Random random = new System.Random();
 
-    private bool open = true;
     private List<string> cookTime = new List<string>{};
     private Image[] microNumImg = new Image[3];
+    private int jarIndex;
 
     private int colorIndex = 0;
     private string[] colors = new string[]{"red", "blue", "yellow"};
@@ -102,13 +106,6 @@ public class PuzzleFunctions : MonoBehaviour
     }
 
     // MICROWAVE
-    public void microwaveDoor(){
-        // open or close door
-        open = !open;
-    }
-    public void microwaveButtonSans(){
-        // do i need these? does interact interactable work?
-    }
     public void microwaveButton(string num){
         if (cookTime.Count >= 3){
             return;
@@ -123,11 +120,26 @@ public class PuzzleFunctions : MonoBehaviour
         }
     }
     public void microwaveStart(){
-        // on correct, do. something. we don't have visuals for this
-        //      solve puzzle
+        microwaveDoor.SetActive(true);
+        // play hum audio?
+        // when done, open door
+        // on all items, swap for gluglug!
     }
     public void addFood(){
-        //???
+        string cur = Bookkeeper.bk.getCurrentCursor();
+        Debug.Log(cur);
+        if (cur.Length == 0 || jarIndex >= 12){
+            return;
+        }
+
+        if (cur.Contains("-captured")){
+            Debug.Log("\tj a r");
+            Image jar = jars[jarIndex].GetComponent<Image>();
+            jar.sprite = Resources.Load<Sprite>(cur);
+            jars[jarIndex].SetActive(true);
+            jarIndex++;
+            Inventory.inv.currToUsedItem(cur);
+        }
     }
 
     // MEDBAY

@@ -121,10 +121,10 @@ TextureImporter:
         serializedVersion: 2
         x: 149
         y: 978
-        width: 68
+        width: 212
         height: 102
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -137,33 +137,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: creepy-plant-bait_1
-      rect:
-        serializedVersion: 2
-        x: 336
-        y: 1063
-        width: 22
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ebc802804b4ac62c0800000000000000
-      internalID: -4436990439729361730
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 50012c1291c7ebf47b0b061fa85f990f
     internalID: 0
     vertices: []
     indices: 

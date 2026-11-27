@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-public class Scene_MessHall : MonoBehaviour
+public class Scene_MessHall1 : MonoBehaviour
 {
     private List<string> intro = new List<string>{"You're hungry, and ships like this probably have cafeterias?",
     "You find someone and ask where the food is, and a few very amused crew members point you in the right direction, one saying in a sort of rumbly voice that they also get forgetful when they're hungry and another clicking the little pincers on their face in what may be their species' equivalent of a tut.",

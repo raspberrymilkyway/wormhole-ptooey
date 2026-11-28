@@ -326,6 +326,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -568,6 +569,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -603,7 +605,7 @@ RectTransform:
   m_Children:
   - {fileID: 1601654505}
   - {fileID: 653816429}
-  m_Father: {fileID: 941477557}
+  m_Father: {fileID: 1201483067}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -1017,6 +1019,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -1618,6 +1621,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -1842,6 +1846,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -1882,7 +1887,6 @@ RectTransform:
   - {fileID: 2083634637}
   - {fileID: 371460634}
   - {fileID: 573352049}
-  - {fileID: 231983815}
   - {fileID: 1953769430}
   m_Father: {fileID: 1302284031}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2048,6 +2052,42 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1196719965}
   m_CullTransparentMesh: 1
+--- !u!1 &1201483066
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1201483067}
+  m_Layer: 5
+  m_Name: InventoryAboveAll
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1201483067
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1201483066}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 231983815}
+  m_Father: {fileID: 1302284031}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 1080}
+  m_SizeDelta: {x: 250, y: 1080}
+  m_Pivot: {x: 1, y: 1}
 --- !u!1 &1281141546
 GameObject:
   m_ObjectHideFlags: 0
@@ -2248,6 +2288,7 @@ RectTransform:
   - {fileID: 1281141547}
   - {fileID: 842394675}
   - {fileID: 1546421622}
+  - {fileID: 1201483067}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2581,6 +2622,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -2687,6 +2729,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -2881,6 +2924,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 1
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: inventory/bracelet
   isSpoken: 0
@@ -3271,6 +3315,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -3789,6 +3834,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 0
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: 
   isSpoken: 0
@@ -4562,6 +4608,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   inventoryItem: 1
+  hideItemAfterClick: 1
   puzzleOpener: 0
   inventoryItemPath: inventory/inventory-jar
   isSpoken: 0

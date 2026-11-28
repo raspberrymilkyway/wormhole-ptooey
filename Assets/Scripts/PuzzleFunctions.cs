@@ -115,7 +115,6 @@ public class PuzzleFunctions : MonoBehaviour
         cookTime.Insert(0, num);
         
         for (int i=0; i< cookTime.Count; i++){
-            Debug.Log("microwave/numbers/numbers-" + cookTime[i]);
             microNumImg[2-i].sprite = Resources.Load<Sprite>("microwave/numbers/numbers-" + cookTime[i]);
         }
     }
@@ -127,18 +126,18 @@ public class PuzzleFunctions : MonoBehaviour
     }
     public void addFood(){
         string cur = Bookkeeper.bk.getCurrentCursor();
-        Debug.Log(cur);
         if (cur.Length == 0 || jarIndex >= 12){
             return;
         }
 
         if (cur.Contains("-captured")){
-            Debug.Log("\tj a r");
             Image jar = jars[jarIndex].GetComponent<Image>();
-            jar.sprite = Resources.Load<Sprite>(cur);
+            jar.sprite = Resources.Load<Sprite>("inventory/" + cur);
             jars[jarIndex].SetActive(true);
             jarIndex++;
-            Inventory.inv.currToUsedItem(cur);
+            Inventory.inv.currToUsedItem("inventory/" + cur);
+            // hide cursor
+            // remove jar from inventory
         }
     }
 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 20343389a5fef3741a829f44f6991f23
+guid: 8b3ccfeefb0525548b146b44f66f6129
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5852592162272058872
-    second: junk_item3_0
+      213: 714126914218291598
+    second: inventory-jar_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: junk_item3_0
+      name: inventory-jar_0
       rect:
         serializedVersion: 2
-        x: 38
-        y: 52
-        width: 375
-        height: 417
+        x: 11
+        y: 0
+        width: 62
+        height: 82
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 802e980df6a67cea0800000000000000
-      internalID: -5852592162272058872
+      spriteID: e81f68615a619e900800000000000000
+      internalID: 714126914218291598
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      junk_item3_0: -5852592162272058872
+      inventory-jar_0: 714126914218291598
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

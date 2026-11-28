@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d833aec926679044bad193d17bc1dbab
+guid: 4d744cd66d1b6b845afcc39437e7e851
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1146871589954027418
-    second: junk_item5_0
+      213: 8895333727205762093
+    second: eye-captured_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +72,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 64
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: junk_item5_0
+      name: eye-captured_0
       rect:
         serializedVersion: 2
-        x: 92
-        y: 80
-        width: 309
-        height: 330
+        x: 11
+        y: 0
+        width: 62
+        height: 82
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a9f723a72a18aef00800000000000000
-      internalID: 1146871589954027418
+      spriteID: d24a6a835e2927b70800000000000000
+      internalID: 8895333727205762093
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      junk_item5_0: 1146871589954027418
+      eye-captured_0: 8895333727205762093
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

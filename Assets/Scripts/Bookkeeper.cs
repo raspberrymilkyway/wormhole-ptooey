@@ -170,6 +170,9 @@ public class Bookkeeper : MonoBehaviour
     protected internal int getJarCount(){
         return jars;
     }
+    protected internal void resetJarCount(){
+        jars = 0;
+    }
 
     protected internal void setPuzzleSolved(string room){
         puzzleRoomsSolved.Add(room);
@@ -203,5 +206,6 @@ public class Bookkeeper : MonoBehaviour
         setPreviousRoom("");
         setDirectionEnteredFrom("");
         resetFinishedIntros();
+        resetJarCount();
     }
 }

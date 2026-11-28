@@ -40,6 +40,7 @@ public class SaveData : MonoBehaviour
         updateDefusedBomb();
         updateIntros();
         updatePuzzleRooms();
+        updateJars();
         string data = JsonUtility.ToJson(progress);
         File.WriteAllText(path, data);
     }
@@ -87,6 +88,9 @@ public class SaveData : MonoBehaviour
     protected internal void updateIntros(){
         progress.introsFinished = Bookkeeper.bk.getIntrosFinished();
     }
+    protected internal void updateJars(){
+        progress.jarCt = Bookkeeper.bk.getJarCount();
+    }
 
     protected internal string[] getLooseItems(){
         return progress.looseInvData;
@@ -133,6 +137,10 @@ public class SaveData : MonoBehaviour
         return progress.puzzleRoomsSolved;
     }
 
+    protected internal int getJarCt(){
+        return progress.jarCt;
+    }
+
     protected internal void clearSaveData(){
         clearData();
         progress.achievedEndings = new bool[6];
@@ -150,6 +158,7 @@ public class SaveData : MonoBehaviour
         progress.defusedBomb = false;
         progress.hadFlashback = false;
         progress.introsFinished = new bool[7];
+        progress.jarCt = 0;
     }
 }
 
@@ -164,6 +173,7 @@ public class Progress
     public string[] puzzleRoomsSolved;
     public bool[] achievedEndings;
     public bool[] introsFinished;
+    public int jarCt;
     public string currentRoom;
     public string previousRoom;
     public bool hadFlashback;

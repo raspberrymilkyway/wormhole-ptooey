@@ -23,6 +23,7 @@ public class Bookkeeper : MonoBehaviour
     private bool canEnterCabin = true;
     private bool hadFlashback = false;
     private bool[] intros = new bool[7];
+    private int jars = 0;
     private Dictionary<string, int> introRooms = new Dictionary<string, int>{{"Cabin", 0}, {"CaptainQuarters", 1}, {"StorageBay", 2}, {"Medbay", 3}, {"MessHall1", 4}, {"MessHall2", 4}, {"MessHall3", 4}, {"MessHall4", 4}, {"Bridge", 5}, {"Hallway", 6}}; //should the messhalls be the same value?
 
     void Start(){
@@ -35,6 +36,7 @@ public class Bookkeeper : MonoBehaviour
         defusedBomb = SaveData.sd.getDefusedBomb();
         intros = SaveData.sd.getIntrosFinished();
         puzzleRoomsSolved = new List<string>(SaveData.sd.getPuzzlesSolved());
+        jars = SaveData.sd.getJarCt();
     }
 
     protected internal void addOpenScene(string scene){
@@ -160,6 +162,13 @@ public class Bookkeeper : MonoBehaviour
     }
     protected internal void resetFlashback(){
         hadFlashback = false;
+    }
+
+    protected internal void increaseJarCount(){
+        jars++;
+    }
+    protected internal int getJarCount(){
+        return jars;
     }
 
     protected internal void setPuzzleSolved(string room){

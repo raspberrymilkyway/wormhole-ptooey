@@ -88,6 +88,15 @@ public class ButtonFunctions : MonoBehaviour
         Inventory.inv.looseToCurrItem("inventory/inventory-feather");
     }
 
+    public void inventoryLeft(){
+        Bookkeeper.bk.decreaseInventoryIndex();
+        InventoryScene.isc.swapInventory();
+    }
+    public void inventoryRight(){
+        Bookkeeper.bk.increaseInventoryIndex();
+        InventoryScene.isc.swapInventory();
+    }
+
     private void clearData(){
         SaveData.sd.clearSaveData();
         Inventory.inv.clearLists();

@@ -31,6 +31,12 @@ public class Inventory : MonoBehaviour
     protected internal List<string> getUsedItems(){
         return usedItems;
     }
+    protected internal int getCountCurrItems(){
+        return currItems.Count;
+    }
+    protected internal string getCurrItem(int index){
+        return currItems[index];
+    }
 
     protected internal bool isItemLoose(string item){
         for (int i=0; i<looseItems.Count; i++){
@@ -72,6 +78,7 @@ public class Inventory : MonoBehaviour
     protected internal void currToUsedItem(string path){
         currItems.Remove(path);
         addUsedItem(path);
+        InventoryScene.isc.removeItemFromDisplay(-1, path);
     }
 
     protected internal void clearLists(){

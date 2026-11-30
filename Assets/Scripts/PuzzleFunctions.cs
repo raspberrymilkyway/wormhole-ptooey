@@ -213,6 +213,7 @@ public class PuzzleFunctions : MonoBehaviour
         currPart = "";
         swapColor = true;
         newImg = true;
+        currGS = 0;
         puzzleRTT.localScale = new Vector3(1, 1, 1);
         puzzleRTB.localScale = new Vector3(1, 1, 1);
         swapPuzzleCursor();
@@ -285,6 +286,7 @@ public class PuzzleFunctions : MonoBehaviour
                 puzzleRTT.localScale = new Vector3(1, 1, 1);
                 imgB.SetNativeSize();
                 puzzleRTB.localScale = new Vector3(1, 1, 1);
+                currGS = 0;
             }
             puzzleCursorTop.SetActive(true);
             puzzleCursorBottom.SetActive(true);

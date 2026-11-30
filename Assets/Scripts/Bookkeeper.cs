@@ -24,6 +24,7 @@ public class Bookkeeper : MonoBehaviour
     private bool hadFlashback = false;
     private bool[] intros = new bool[7];
     private int jars = 0;
+    private int currInvIndex = 0;
     private Dictionary<string, int> introRooms = new Dictionary<string, int>{{"Cabin", 0}, {"CaptainQuarters", 1}, {"StorageBay", 2}, {"Medbay", 3}, {"MessHall1", 4}, {"MessHall2", 4}, {"MessHall3", 4}, {"MessHall4", 4}, {"Bridge", 5}, {"Hallway", 6}}; //should the messhalls be the same value?
 
     void Start(){
@@ -172,6 +173,19 @@ public class Bookkeeper : MonoBehaviour
     }
     protected internal void resetJarCount(){
         jars = 0;
+    }
+
+    protected internal void setInventoryIndex(int index){
+        currInvIndex = index;
+    }
+    protected internal void increaseInventoryIndex(){
+        currInvIndex++;
+    }
+    protected internal void decreaseInventoryIndex(){
+        currInvIndex--;
+    }
+    protected internal int getInventoryIndex(){
+        return currInvIndex;
     }
 
     protected internal void setPuzzleSolved(string room){
